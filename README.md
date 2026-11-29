@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1795932542" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1795982623" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1795932542" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1795982623" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1795932542" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1795982623" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/olaughter/300-task-multimodal-benchmark-uncovers-hidden-concepts-41on"><b>300‑task multimodal benchmark uncovers hidden concepts</b></a><br><sub>A multimodal web benchmark comprising 300 test tasks (400 total tasks across development and test sets) exposes systematic blind spots in modern…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/debashish_ghosal/an-app-claimed-its-ai-knows-what-your-body-needs-heres-what-medical-ai-actually-does-2eae"><b>An App Claimed Its AI 'Knows What Your Body Needs.' Here's What Medical AI Actually Does.</b></a><br><sub>An App Claimed Its AI 'Knows What Your Body Needs.' Here's What Medical AI Actually Does. A relative forwarded me a health app ad last month: &quot;Our…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 26m ago</sub><br><a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"><b>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next"><b>An Update from Lapham's Quarterly</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 2d ago</sub><br><a href="https://laravel-news.com/laravel-autobuilder?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel AutoBuilder: Build Visual Automation Workflows</b></a><br><sub>Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/pun-php-toolchain?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pun: Format, Lint, and Analyze PHP With One Rust Binary</b></a><br><sub>Pun is a Rust binary in public beta that formats, lints, and analyzes PHP 8.3+ code, installs Composer packages, and reads one pun.toml config…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4"><b>I Tried to Vibe-Code My Way Out of Job Hunting. It Broke in a Week</b></a><br><sub>Full disclosure: I'm a product manager at Spicrawl. This is the feature I wish had existed during my own job search, before I joined. The tab…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/yonto/a-dlna-control-point-in-kotlin-discovery-and-eight-soap-actions-4ghb"><b>A DLNA control point in Kotlin: discovery and eight SOAP actions</b></a><br><sub>When you press Cast in Yonto Player on an Android phone, one of the sections in the picker is DLNA: TVs, Kodi boxes and AV receivers that take a…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://arclikes.com"><b>A curated selection of Arc-inspired browsers</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"><b>Why I can't sell you a €1 email inbox</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/laravel-autobuilder?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel AutoBuilder: Build Visual Automation Workflows</b></a><br><sub>Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/pun-php-toolchain?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pun: Format, Lint, and Analyze PHP With One Rust Binary</b></a><br><sub>Pun is a Rust binary in public beta that formats, lints, and analyzes PHP 8.3+ code, installs Composer packages, and reads one pun.toml config…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1795932542" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1795982623" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1795932542" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1795982623" width="100%" alt="Thanks for stopping by">
 </div>
