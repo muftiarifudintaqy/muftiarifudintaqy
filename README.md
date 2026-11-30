@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1795982623" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1796021423" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1795982623" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1796021423" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1795982623" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1796021423" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/its_mike_alex/i-tried-to-vibe-code-my-way-out-of-job-hunting-it-broke-in-a-week-3oc4"><b>I Tried to Vibe-Code My Way Out of Job Hunting. It Broke in a Week</b></a><br><sub>Full disclosure: I'm a product manager at Spicrawl. This is the feature I wish had existed during my own job search, before I joined. The tab…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/yonto/a-dlna-control-point-in-kotlin-discovery-and-eight-soap-actions-4ghb"><b>A DLNA control point in Kotlin: discovery and eight SOAP actions</b></a><br><sub>When you press Cast in Yonto Player on an Android phone, one of the sections in the picker is DLNA: TVs, Kodi boxes and AV receivers that take a…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://arclikes.com"><b>A curated selection of Arc-inspired browsers</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"><b>Why I can't sell you a €1 email inbox</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/laravel-autobuilder?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel AutoBuilder: Build Visual Automation Workflows</b></a><br><sub>Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/pun-php-toolchain?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pun: Format, Lint, and Analyze PHP With One Rust Binary</b></a><br><sub>Pun is a Rust binary in public beta that formats, lints, and analyzes PHP 8.3+ code, installs Composer packages, and reads one pun.toml config…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/factqlai/the-join-that-silently-double-counts-your-revenue-reproduce-it-in-postgres-fix-it-3-ways-4lk6"><b>The join that silently double-counts your revenue (reproduce it in Postgres, fix it 3 ways)</b></a><br><sub>You run &quot;revenue by category&quot;. The table looks fine. Then someone adds up the rows and gets twice your actual revenue. Nothing errored. Every row…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/oasolomon/class-dependent-effects-of-data-augmentation-in-object-detection-3eak"><b>Class-Dependent Effects of Data Augmentation in Object Detection</b></a><br><sub>Class-Dependent Effects of Data Augmentation in Object Detection Consider a single photograph of a damaged bridge. Increasing the contrast — a…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://unya.github.io/xl1200-emu/"><b>Emulator for Symbolics XL-1200 Lisp machine</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://cyrusjavan.com/posts/solving-with-uniqueness/"><b>Sudoku's Hidden Rule</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/laravel-autobuilder?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel AutoBuilder: Build Visual Automation Workflows</b></a><br><sub>Laravel AutoBuilder adds a visual workflow editor to your app. Connect Eloquent events, conditions, and actions, then extend it with custom PHP…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 4d ago</sub><br><a href="https://laravel-news.com/pun-php-toolchain?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pun: Format, Lint, and Analyze PHP With One Rust Binary</b></a><br><sub>Pun is a Rust binary in public beta that formats, lints, and analyzes PHP 8.3+ code, installs Composer packages, and reads one pun.toml config…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1795982623" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796021423" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1795982623" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1796021423" width="100%" alt="Thanks for stopping by">
 </div>
