@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1796088118" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1796175108" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1796088118" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1796175108" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1796088118" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1796175108" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/bridgette_wisoky/types-of-rugcheck-approaches-for-trading-bots-pipeline-order-1eh4"><b>Types of rugcheck approaches for trading bots: pipeline order</b></a><br><sub>A rugcheck for trading bots uses four approaches: static mint reads, distribution analysis, swap simulation, and funding-graph analysis. For an…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/yuanzhirobotics/best-ugv-for-agricultural-field-monitoring-warthog-bunker-or-hunter-139f"><b>Best UGV for agricultural field monitoring: Warthog, Bunker or Hunter</b></a><br><sub>By the engineering team at YUANZHI ROBOTICS. We design and build sensor payloads for robot dogs, UGVs and drones. Originally published on our…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"><b>GPT-6 Astra sabotages AI safety efforts</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://adventofpuzzles.io/"><b>Advent of Puzzles – An advent calendar with 25 logic puzzles</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>NODE.JS</code> 2h ago</sub><br><a href="https://nodejs.org/en/blog/release/v24.23.0"><b>Node.js 24.23.0 (LTS)</b></a></td><td width="50%" valign="top"><sub><code>NODE.JS</code> 2h ago</sub><br><a href="https://nodejs.org/en/blog/release/v26.14.0"><b>Node.js 26.14.0 (LTS)</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/valenciamoss6824/nodejs-domain-verification-3-webhook-admission-gates-for-tenant-mail-25fd"><b>Node.js Domain Verification — 3 Webhook Admission Gates for Tenant Mail</b></a><br><sub>Keep customer-owned mail domains under customer authority; use platform-owned zones where the platform actually controls the sending identity. In…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/gewumind/open-your-backend-to-apps-and-partners-without-handing-over-the-database-54l4"><b>Open Your Backend to Apps and Partners Without Handing Over the Database</b></a><br><sub>Your backend is done. The admin console works, the business runs on it, and for a while the only consumer of your API is your own frontend. Then…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"><b>Warren Buffett has died</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 4h ago</sub><br><a href="https://caveman.so/news/introducing-caveling-2-mini"><b>Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 5h ago</sub><br><a href="https://laravel-news.com/laravel-rust?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust: A New Rust Web Framework From Laravel</b></a><br><sub>Laravel Rust is a new open-source web framework for Rust with routing, models, auth, queues, and Inertia support, compiled into a single binary.…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 5h ago</sub><br><a href="https://laravel-news.com/laravel-converse-agent-kit?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Converse and Agent Kit for Chat Bots and AI Agents</b></a><br><sub>Laravel Converse is a new first-party package for chat bots in Slack, Telegram, GitHub, and web chat. Agent Kit is a starter kit for AI agents.…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796088118" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796175108" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1796088118" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1796175108" width="100%" alt="Thanks for stopping by">
 </div>
