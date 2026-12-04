@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1796369742" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1796416052" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1796369742" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1796416052" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1796369742" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1796416052" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/shireff/where-to-put-use-client-in-nextjs-it-is-a-boundary-not-a-component-flag-2c5h"><b>Where to put &quot;use client&quot; in Next.js: it is a boundary, not a component flag</b></a><br><sub>Most of the confusion around &quot;use client&quot; comes from one wrong mental model: that it marks a component as &quot;client-only&quot;. It doesn't. It marks a…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/svgmaker-io/text-in-svg-why-your-font-changes-on-someone-elses-screen-i3d"><b>Text in SVG: why your font changes on someone else's screen</b></a><br><sub>You send a logo as an SVG. On your screen the wordmark is in the font you picked. On the client's screen it is in Times New Roman. Nothing is…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 7h ago</sub><br><a href="https://www.freecodecamp.org/news/localize-react-app-german-i18next/"><b>How to Localize a React App for German-Speaking Users with i18next</b></a><br><sub>If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 15h ago</sub><br><a href="https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/"><b>How to Deploy Genkit Apps on Cloudflare Workers</b></a><br><sub>Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 2d ago</sub><br><a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"><b>How do you build securely when AI is writing more of the code?</b></a><br><sub>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where…</sub></td><td width="50%" valign="top"><sub><code>NODE.JS</code> 2d ago</sub><br><a href="https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"><b>Wednesday, December 9, 2026 Security Releases</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/solverteam_2bfcd15809a73c/idempotent-imports-avoiding-duplicate-vouchers-1b3e"><b>Idempotent Imports: Avoiding Duplicate Vouchers</b></a><br><sub>Any import that runs over a network will eventually run twice: the user double-clicks, a timeout fires after the server already saved, or a retry…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/bascoibm/the-real-cost-of-running-your-own-kubernetes-control-plane-is-a-calendar-not-a-line-item-3e75"><b>The Real Cost of Running Your Own Kubernetes Control Plane Is a Calendar, Not a Line Item</b></a><br><sub>Stand up a self-managed Kubernetes cluster with kubeadm (the standard Kubernetes bootstrap tool) on the day a new minor version ships, then leave…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 54m ago</sub><br><a href="https://github.com/needlestack/lest-c64"><b>C64 3D first person game written in assembly by an LLM</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 55m ago</sub><br><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"><b>Measuring model capabilities for pacing the frontier</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 4h ago</sub><br><a href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"><b>How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback</b></a><br><sub>In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 5h ago</sub><br><a href="https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/"><b>Build iOS &amp; Android Apps with Claude Code, Expo, and Parallel AI Agents</b></a><br><sub>Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796369742" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796416052" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1796369742" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1796416052" width="100%" alt="Thanks for stopping by">
 </div>
