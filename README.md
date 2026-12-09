@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1796752169" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1796786577" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1796752169" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1796786577" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1796752169" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1796786577" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/frontendfacile/css-wrapped-2026-33-novita-css-gia-in-chrome-organizzate-in-5-aree-pratiche-5ggb"><b>CSS Wrapped 2026: 33 novità CSS già in Chrome, organizzate in 5 aree pratiche</b></a><br><sub>Un riepilogo ragionato delle funzionalità più interessanti: layout, tipografia, colore, interazione e performance. Il 2026 è stato un anno…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/remycalder/what-would-an-agents-pr-need-to-show-before-youd-merge-it-without-reading-every-line-3c6e"><b>What would an agent's PR need to show before you'd merge it without reading every line?</b></a><br><sub>This is part of a series where I'm putting 18 small product ideas in front of people over 4 weeks and building the ones people actually want.…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 34m ago</sub><br><a href="https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"><b>Frank Miller, Comic Book Titan, Dies at 69</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 46m ago</sub><br><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"><b>Nano Banana 3</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 4h ago</sub><br><a href="https://laravel-news.com/progress-laravel-job-tracking?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Progress: Track Laravel Jobs and Item History</b></a><br><sub>Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status.…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 19h ago</sub><br><a href="https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/"><b>How to Build a Container Runtime in Go</b></a><br><sub>When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/lena-money/find-exec-printed-the-json-error-but-my-check-still-exited-0-3087"><b>find -exec printed the JSON error, but my check still exited 0</b></a><br><sub>A config check in a build script looked like this: find configs -name '*.json' -exec python3 -m json.tool { } \ ; &gt; /dev/null One file had a…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/robert-eth/what-happens-when-a-cowswap-order-expires-1ccg"><b>What Happens When a Cowswap Order Expires?</b></a><br><sub>When a cowswap order expires, its unfilled amount can no longer execute; any fills already completed remain complete. Picture a trader who signs…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"><b>GameStop exits its entire Bitcoin position at below purchase price</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 6h ago</sub><br><a href="https://www.science.org/content/blog-post/after-lead-detonation-iowa"><b>After the Lead Detonation in Iowa</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 7h ago</sub><br><a href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"><b>Secure your repository in two minutes with gh secure</b></a><br><sub>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 8h ago</sub><br><a href="https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/"><b>How to Manage Context for Long-Running AI Agents</b></a><br><sub>If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796752169" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796786577" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1796752169" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1796786577" width="100%" alt="Thanks for stopping by">
 </div>
