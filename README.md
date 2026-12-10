@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1796846977" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1796909475" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1796846977" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1796909475" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1796846977" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1796909475" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/yonto/why-a-media-player-keeps-its-whole-state-as-records-in-one-sqlite-file-50ae"><b>Why a media player keeps its whole state as records in one SQLite file</b></a><br><sub>A media player keeps more state than it looks like. Yonto Player remembers the sources a viewer added, what was watched, where each film stopped,…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/sophie-pyxis/c4-mantenha-perto-do-codigo-o-diagrama-que-explica-o-sistema-1g89"><b>C4 | Mantenha perto do código o diagrama que explica o sistema</b></a><br><sub>Fotografia noturna de inspiração analógica com iluminação azul e âmbar. Uma ampulheta luminosa aparece diante de uma oficina escura, com um…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"><b>France bill would jail Monero and crypto-mixer users for five years</b></a></td><td width="50%" valign="top"><sub><code>GITHUB</code> 2h ago</sub><br><a href="https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/"><b>Creative coding from algoraves to quantum computing</b></a><br><sub>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"><b>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</b></a></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 2h ago</sub><br><a href="https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/"><b>Build AI Agents from Scratch with JavaScript</b></a><br><sub>An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/pinguxx/why-ai-uis-all-look-the-same-and-the-4-design-skills-i-chain-before-shipping-5539"><b>Why AI UIs all look the same (and the 4 design skills I chain before shipping)</b></a><br><sub>Why vague prompts produce generic purple gradients Language models average their training data. Ask an agent to &quot;build a modern SaaS dashboard&quot;…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/sarah_m/163-companies-posted-200-us-data-engineer-roles-this-week-5h00"><b>163 companies posted 200 US data engineer roles this week</b></a><br><sub>I expected a handful of logos to eat the whole board. Instead, the top poster here is Snowflake with 5 listings, and after that it falls off fast.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 41m ago</sub><br><a href="https://github.com/QwenLM/Qwen-SVG"><b>Qwen-SVG</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 42m ago</sub><br><a href="https://wassimulator.com/blog/programming-vehicles-in-games"><b>Programming Vehicles in Games</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 12h ago</sub><br><a href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"><b>GitHub availability report: November 2026</b></a><br><sub>In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report:…</sub></td><td width="50%" valign="top"><sub><code>NODE.JS</code> 14h ago</sub><br><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0"><b>Node.js 27.0.0-alpha.0.3.0 (Alpha)</b></a></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796846977" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796909475" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1796846977" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1796909475" width="100%" alt="Thanks for stopping by">
 </div>
