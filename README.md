@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1796979492" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797052946" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1796979492" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797052946" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1796979492" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797052946" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/leo_wong_12555ba8c901c8ce/six-tiny-game-sites-six-different-failure-modes-and-the-one-mechanic-that-saved-each-58ck"><b>Six tiny game sites, six different failure modes (and the one mechanic that saved each)</b></a><br><sub>Six small browser sites, six different failure modes. Here is what actually kept traffic on each one, and what I had to delete. I keep a pile of…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/stephencolor/streaming-markdown-in-uikit-what-one-token-should-actually-cost-4p0l"><b>Streaming markdown in UIKit: what one token should actually cost</b></a><br><sub>Every chat screen that shows a model's answer ends up at the same line: textView . attributedText = render ( everythingSoFar ) It is correct, it…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"><b>How to Make Real Pixel Art Games with AI</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 4h ago</sub><br><a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"><b>Is your son an open source AI hacker?</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 11h ago</sub><br><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"><b>Update on the May 2026 GitHub security incident</b></a><br><sub>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 19h ago</sub><br><a href="https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default</b></a><br><sub>Laravels dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/grow_vai/idempotent-order-webhooks-three-constraints-no-queue-required-l4j"><b>Idempotent order webhooks: three constraints, no queue required</b></a><br><sub>Payment providers retry. Carriers retry. Your own worker retries when it times out halfway through. If a retried webhook can flip an order into a…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/mythex/how-to-choose-garage-management-software-in-the-uae-and-when-to-build-your-own-5b60"><b>How to Choose Garage Management Software in the UAE (and When to Build Your Own)</b></a><br><sub>Walk into most independent garages in Al Quoz or the Sharjah industrial areas at 10am and you'll see the same system: a whiteboard with plate…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 12h ago</sub><br><a href="https://www.freecodecamp.org/news/weight-space-programming-explained/"><b>Weight Space Programming Explained</b></a><br><sub>On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: &quot;Sparks of Weight-Space Programming: LLMs can natively…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 15h ago</sub><br><a href="https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Packagist Imports GitHub Security Advisories</b></a><br><sub>Packagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 1d ago</sub><br><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"><b>Update on the May 2026 GitHub security incident</b></a><br><sub>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 2d ago</sub><br><a href="https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default</b></a><br><sub>Laravels dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1796979492" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797052946" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1796979492" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797052946" width="100%" alt="Thanks for stopping by">
 </div>
