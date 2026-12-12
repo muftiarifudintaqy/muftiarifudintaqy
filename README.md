@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797052946" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797111857" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797052946" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797111857" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797052946" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797111857" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/grow_vai/idempotent-order-webhooks-three-constraints-no-queue-required-l4j"><b>Idempotent order webhooks: three constraints, no queue required</b></a><br><sub>Payment providers retry. Carriers retry. Your own worker retries when it times out halfway through. If a retried webhook can flip an order into a…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/mythex/how-to-choose-garage-management-software-in-the-uae-and-when-to-build-your-own-5b60"><b>How to Choose Garage Management Software in the UAE (and When to Build Your Own)</b></a><br><sub>Walk into most independent garages in Al Quoz or the Sharjah industrial areas at 10am and you'll see the same system: a whiteboard with plate…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 12h ago</sub><br><a href="https://www.freecodecamp.org/news/weight-space-programming-explained/"><b>Weight Space Programming Explained</b></a><br><sub>On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: &quot;Sparks of Weight-Space Programming: LLMs can natively…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 15h ago</sub><br><a href="https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Packagist Imports GitHub Security Advisories</b></a><br><sub>Packagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 1d ago</sub><br><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"><b>Update on the May 2026 GitHub security incident</b></a><br><sub>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 2d ago</sub><br><a href="https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default</b></a><br><sub>Laravels dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/nooksheet/how-to-run-a-job-search-like-a-project-a-notion-tracker-setup-2pa2"><b>How to Run a Job Search Like a Project: A Notion Tracker Setup</b></a><br><sub>Most job searches don't stall because someone isn't trying hard. They stall because the process is spread across too many places: bookmarks in the…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 11m ago</sub><br><a href="https://dev.to/ilya_mozerov_867dbdd91feb/the-network-window-said-down-and-could-not-say-which-leg-a-bounded-check-that-measures-both-4jok"><b>The network window said DOWN and could not say which leg: a bounded check that measures both</b></a><br><sub>A network dashboard had one honest verdict and one vague line under it. The verdict said the home internet was DOWN. The line under it showed…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 31m ago</sub><br><a href="https://www.tunbury.org/2026/12/02/zinc-fpga/"><b>Zinc: An OCaml Bytecode CPU on FPGA</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 32m ago</sub><br><a href="https://claude.com/pricing"><b>Claude Ultra Plan now only 10x Pro</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 1d ago</sub><br><a href="https://www.freecodecamp.org/news/weight-space-programming-explained/"><b>Weight Space Programming Explained</b></a><br><sub>On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: &quot;Sparks of Weight-Space Programming: LLMs can natively…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 1d ago</sub><br><a href="https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Packagist Imports GitHub Security Advisories</b></a><br><sub>Packagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797052946" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797111857" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797052946" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797111857" width="100%" alt="Thanks for stopping by">
 </div>
