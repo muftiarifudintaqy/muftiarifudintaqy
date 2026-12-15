@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797233228" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797327624" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797233228" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797327624" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797233228" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797327624" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/topedge_ai/designing-a-post-purchase-whatsapp-journey-for-shopify-one-delivery-event-four-waits-and-a-stop-4pba"><b>Designing a Post-Purchase WhatsApp Journey for Shopify: One Delivery Event, Four Waits and a Stop</b></a><br><sub>Most retention logic for a Shopify store fits in one sentence: when an order is delivered, wait, check, send, and stop when the buyer comes back.…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/appjs_7055/the-last-line-has-no-newline-a-framing-exercise-for-codex-exec-json-readers-36ld"><b>The Last Line Has No Newline: A Framing Exercise for codex exec --json Readers</b></a><br><sub>A hypothetical capture, and the one documented fact behind it Suppose a reviewer bot needs two things from one non-interactive AI CLI run: a final…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 3d ago</sub><br><a href="https://www.freecodecamp.org/news/weight-space-programming-explained/"><b>Weight Space Programming Explained</b></a><br><sub>On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: &quot;Sparks of Weight-Space Programming: LLMs can natively…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Packagist Imports GitHub Security Advisories</b></a><br><sub>Packagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 3d ago</sub><br><a href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"><b>Update on the May 2026 GitHub security incident</b></a><br><sub>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 4d ago</sub><br><a href="https://laravel-news.com/laravel-dimensions-rule-svg?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default</b></a><br><sub>Laravels dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/abhay_kushwaha_67ba605257/45-open-source-finance-math-and-developer-formulas-implemented-in-pure-client-side-js-2gkn"><b>45 Open-Source Finance, Math, and Developer Formulas Implemented in Pure Client-Side JS</b></a><br><sub>Whenever I needed a quick amortization check, cron parser, SHA-256 verifier, or date-duration calculation, I kept running into bloated pages full…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/panscience/thinking-of-a-technology-joint-venture-in-india-eight-questions-to-answer-before-anyone-signs-5f96"><b>Thinking of a technology joint venture in India? Eight questions to answer before anyone signs</b></a><br><sub>Most joint ventures do not fail because the idea was bad. They fail because the partners never agreed, in writing, on what would later split them.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"><b>Beal's Conjecture Solved [pdf]</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html"><b>Why Scientists Can't Recreate the Sound of Stradivarius Violins</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 9h ago</sub><br><a href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"><b>How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena</b></a><br><sub>Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 15h ago</sub><br><a href="https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/"><b>How to Build an AI Agent with Encryption and Cryptographic Authorization</b></a><br><sub>AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797233228" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797327624" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797233228" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797327624" width="100%" alt="Thanks for stopping by">
 </div>
