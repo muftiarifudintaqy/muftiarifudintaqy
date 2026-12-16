@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797399600" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797439736" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797399600" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797439736" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797399600" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797439736" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/techfieldsolution/a-doctor-booking-app-for-a-small-town-in-bihar-what-actually-mattered-34hf"><b>A doctor booking app for a small town in Bihar: what actually mattered</b></a><br><sub>Forbesganj is a small town in Bihar. Booking a doctor there used to mean travelling to the clinic, standing in line, and hoping your turn came…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 40m ago</sub><br><a href="https://dev.to/faraz_farhan_83ed23a154a2/ai-just-gave-blind-users-a-new-pair-of-eyes-the-price-is-the-problem-11oe"><b>AI Just Gave Blind Users a New Pair of Eyes. The Price Is the Problem</b></a><br><sub>Imagine you cannot see the expiry date on a medicine bottle. You cannot read the menu in a restaurant. You cannot tell which bus just stopped in…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 46m ago</sub><br><a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"><b>I Don't Want to Brag but I Solved Cell Phones in the Classroom</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 56m ago</sub><br><a href="https://sparkyniner.github.io/undertone/"><b>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 10h ago</sub><br><a href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"><b>How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained</b></a><br><sub>Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 14h ago</sub><br><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"><b>How GitHub Copilot Fusion can save energy on coding agent tasks</b></a><br><sub>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/rahulpatel451/open-source-fix-reproduce-a-monkeyai-billing-filter-mismatch-984"><b>Open-Source Fix: Reproduce a MonkeyAI Billing Filter Mismatch</b></a><br><sub>What the pinned source establishes A contributor investigating a billing-detail discrepancy needs to separate the labels shown in the UI from the…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/dnguyen029/what-ai-missed-in-a-leaky-vase-4bd4"><b>What AI Missed in a Leaky Vase</b></a><br><sub>Could AI find the person who’s trying to do on purpose what you just did by accident? Imagine you’ve spent six months developing a white finish…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 24m ago</sub><br><a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"><b>$799-a-month water heater uses two RTX 4090s to heat your shower and run AI</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 45m ago</sub><br><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"><b>Gemini Titanium</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 1h ago</sub><br><a href="https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pelican Panel 1.0 Uses Filament to Manage Game Servers</b></a><br><sub>Pelican Panel 1.0 is a free, open source game server panel built on Laravel 13 and Filament 5. See how it runs Minecraft and other games in…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3h ago</sub><br><a href="https://laravel-news.com/laravel-13-47-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Batched Job Assertions and Queue Fixes in Laravel PHP 13.47</b></a><br><sub>Laravel PHP 13.47 adds Bus::assertBatchedJob() for testing batches, FailOnException middleware on queued notifications, and MariaDB JSON fixes.…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797399600" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797439736" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797399600" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797439736" width="100%" alt="Thanks for stopping by">
 </div>
