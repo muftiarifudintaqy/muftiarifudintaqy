@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797439736" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797464999" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797439736" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797464999" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797439736" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797464999" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/rahulpatel451/open-source-fix-reproduce-a-monkeyai-billing-filter-mismatch-984"><b>Open-Source Fix: Reproduce a MonkeyAI Billing Filter Mismatch</b></a><br><sub>What the pinned source establishes A contributor investigating a billing-detail discrepancy needs to separate the labels shown in the UI from the…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/dnguyen029/what-ai-missed-in-a-leaky-vase-4bd4"><b>What AI Missed in a Leaky Vase</b></a><br><sub>Could AI find the person who’s trying to do on purpose what you just did by accident? Imagine you’ve spent six months developing a white finish…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 24m ago</sub><br><a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"><b>$799-a-month water heater uses two RTX 4090s to heat your shower and run AI</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 45m ago</sub><br><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"><b>Gemini Titanium</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 1h ago</sub><br><a href="https://laravel-news.com/pelican-panel-1-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pelican Panel 1.0 Uses Filament to Manage Game Servers</b></a><br><sub>Pelican Panel 1.0 is a free, open source game server panel built on Laravel 13 and Filament 5. See how it runs Minecraft and other games in…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3h ago</sub><br><a href="https://laravel-news.com/laravel-13-47-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Batched Job Assertions and Queue Fixes in Laravel PHP 13.47</b></a><br><sub>Laravel PHP 13.47 adds Bus::assertBatchedJob() for testing batches, FailOnException middleware on queued notifications, and MariaDB JSON fixes.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/felixnullbyte/reportlab-registerfontfamily-bold-and-italic-custom-fonts-2ika"><b>ReportLab registerFontFamily: Bold and Italic Custom Fonts</b></a><br><sub>You registered a branded TTF, set it as the paragraph font, added and tags, and the PDF came out with no bold or italic at all. The markup was…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/nanafy/why-indexing-raw-chats-beats-write-time-llm-memory-and-how-it-beat-a-60k-star-tool-on-token-1d6k"><b>Why indexing raw chats beats write-time LLM memory, and how it beat a 60k-star tool on token efficiency</b></a><br><sub>Back in July I snapped. I have ADHD and terrible working memory. On any given day I have 5 or 6 terminals open across Claude Code, Codex,…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 48m ago</sub><br><a href="https://wisdomtable.ai/"><b>Show HN: I'm 80 and built a wisdom playground with AI</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://opencode.ai/status/"><b>OpenCode – Degraded Performance</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 6h ago</sub><br><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"><b>How to use evals to make GitHub Copilot more effective</b></a><br><sub>This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 7h ago</sub><br><a href="https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.4: Unique Jobs, Precognition</b></a><br><sub>Laravel Rust and Laravel Go 0.4.0 add unique queue jobs, live form validation with Precognition, filtered eager loads, and authentication events.…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797439736" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797464999" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797439736" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797464999" width="100%" alt="Thanks for stopping by">
 </div>
