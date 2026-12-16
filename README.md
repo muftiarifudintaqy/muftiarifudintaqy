@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797327624" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797399600" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797327624" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797399600" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797327624" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797399600" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/abhay_kushwaha_67ba605257/45-open-source-finance-math-and-developer-formulas-implemented-in-pure-client-side-js-2gkn"><b>45 Open-Source Finance, Math, and Developer Formulas Implemented in Pure Client-Side JS</b></a><br><sub>Whenever I needed a quick amortization check, cron parser, SHA-256 verifier, or date-duration calculation, I kept running into bloated pages full…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/panscience/thinking-of-a-technology-joint-venture-in-india-eight-questions-to-answer-before-anyone-signs-5f96"><b>Thinking of a technology joint venture in India? Eight questions to answer before anyone signs</b></a><br><sub>Most joint ventures do not fail because the idea was bad. They fail because the partners never agreed, in writing, on what would later split them.…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"><b>Beal's Conjecture Solved [pdf]</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html"><b>Why Scientists Can't Recreate the Sound of Stradivarius Violins</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 9h ago</sub><br><a href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"><b>How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena</b></a><br><sub>Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 15h ago</sub><br><a href="https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/"><b>How to Build an AI Agent with Encryption and Cryptographic Authorization</b></a><br><sub>AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/techfieldsolution/a-doctor-booking-app-for-a-small-town-in-bihar-what-actually-mattered-34hf"><b>A doctor booking app for a small town in Bihar: what actually mattered</b></a><br><sub>Forbesganj is a small town in Bihar. Booking a doctor there used to mean travelling to the clinic, standing in line, and hoping your turn came…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 40m ago</sub><br><a href="https://dev.to/faraz_farhan_83ed23a154a2/ai-just-gave-blind-users-a-new-pair-of-eyes-the-price-is-the-problem-11oe"><b>AI Just Gave Blind Users a New Pair of Eyes. The Price Is the Problem</b></a><br><sub>Imagine you cannot see the expiry date on a medicine bottle. You cannot read the menu in a restaurant. You cannot tell which bus just stopped in…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 46m ago</sub><br><a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"><b>I Don't Want to Brag but I Solved Cell Phones in the Classroom</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 56m ago</sub><br><a href="https://sparkyniner.github.io/undertone/"><b>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 10h ago</sub><br><a href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"><b>How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained</b></a><br><sub>Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 14h ago</sub><br><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"><b>How GitHub Copilot Fusion can save energy on coding agent tasks</b></a><br><sub>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797327624" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797399600" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797327624" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797399600" width="100%" alt="Thanks for stopping by">
 </div>
