@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797464999" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797483533" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797464999" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797483533" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797464999" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797483533" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/felixnullbyte/reportlab-registerfontfamily-bold-and-italic-custom-fonts-2ika"><b>ReportLab registerFontFamily: Bold and Italic Custom Fonts</b></a><br><sub>You registered a branded TTF, set it as the paragraph font, added and tags, and the PDF came out with no bold or italic at all. The markup was…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/nanafy/why-indexing-raw-chats-beats-write-time-llm-memory-and-how-it-beat-a-60k-star-tool-on-token-1d6k"><b>Why indexing raw chats beats write-time LLM memory, and how it beat a 60k-star tool on token efficiency</b></a><br><sub>Back in July I snapped. I have ADHD and terrible working memory. On any given day I have 5 or 6 terminals open across Claude Code, Codex,…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 48m ago</sub><br><a href="https://wisdomtable.ai/"><b>Show HN: I'm 80 and built a wisdom playground with AI</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://opencode.ai/status/"><b>OpenCode – Degraded Performance</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 6h ago</sub><br><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"><b>How to use evals to make GitHub Copilot more effective</b></a><br><sub>This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 7h ago</sub><br><a href="https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.4: Unique Jobs, Precognition</b></a><br><sub>Laravel Rust and Laravel Go 0.4.0 add unique queue jobs, live form validation with Precognition, filtered eager loads, and authentication events.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/dpdkwrt/nanowrt-ep01xia-zai-pao-man-you-xi-jiu-qia--kdf"><b>NanoWRT EP.01 下載跑滿，遊戲就卡？</b></a><br><sub>下載跑滿時，遊戲為什麼會卡？用 45 秒看看 NanoWRT 如何讓 OpenWrt 處理新連線、DPDK 轉送符合條件的封包，再用排隊與限速控制延遲。 控制台數據與曲線為示意，並非實機效能測試結果。旁白由 AI 合成。 NanoPi R3S-LTS 產品照來源為 FriendlyElec。…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/magnus_ferm/dev-news-digest-17-dec-2026-0600-4fg6"><b>Dev News Digest: 17 Dec 2026, 06:00</b></a><br><sub>A quick roundup of AI and developer news since the last digest. AI models &amp;amp; research Google ships Gemini Live 1 and a full-duplex voice model…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 3h ago</sub><br><a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"><b>A woman buried in France 23k years ago carried Siberian DNA</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 4h ago</sub><br><a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x"><b>PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 7h ago</sub><br><a href="https://www.freecodecamp.org/news/introducing-contributor-cohorts/"><b>Introducing Contributor Cohorts</b></a><br><sub>Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 11h ago</sub><br><a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"><b>How to use evals to make GitHub Copilot more effective</b></a><br><sub>This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797464999" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797483533" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797464999" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797483533" width="100%" alt="Thanks for stopping by">
 </div>
