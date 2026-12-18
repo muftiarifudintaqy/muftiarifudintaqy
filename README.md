@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797595800" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797630076" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797595800" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797630076" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797595800" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797630076" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/tenderdata/get-new-government-tenders-in-a-spreadsheet-every-morning-eu-uk-us-canada-australia-944"><b>Get new government tenders in a spreadsheet every morning (EU, UK, US, Canada, Australia)</b></a><br><sub>If you sell to governments, you probably check a few tender portals every week. TED for the EU, Find a Tender and Contracts Finder for the UK,…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/axrisi/mistral-ai-5-nano-and-flash-95b-cyber-efficiency-coding-gaps-and-the-1b-license-4ggm"><b>Mistral AI 5 Nano and Flash: 95B cyber efficiency, coding gaps, and the $1B license</b></a><br><sub>Frontier open-weight AI has mostly looked like a hardware arms race: Kimi K3.1 Pro weighs in at 2.8 trillion parameters, Amazon Ergo sits at 1.1…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 11h ago</sub><br><a href="https://www.freecodecamp.org/news/n8n-error-handling-and-retries/"><b>How to Handle Errors and Retries in n8n Workflows</b></a><br><sub>A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 13h ago</sub><br><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"><b>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</b></a><br><sub>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations,…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>NODE.JS</code> 19h ago</sub><br><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0"><b>Node.js 27.0.0-alpha.0.4.0 (Alpha)</b></a></td><td width="50%" valign="top"><sub><code>NODE.JS</code> 21h ago</sub><br><a href="https://nodejs.org/en/blog/release/v26.15.1"><b>Node.js 26.15.1 (LTS)</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/deepgyre/bull-or-bear-how-we-turned-a-market-opinion-into-checks-that-can-fail-2oh2"><b>Bull or bear? How we turned a market opinion into checks that can fail</b></a><br><sub>&quot;Are we in a bull run?&quot; is a bad question for a chart. It has no test attached. So before writing about the market this week, we split it into…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/ngsfilenotes/beulruseukeurin-deompeu-paileul-windbgro-yeoleo-weonin-deuraibeoreul-jobhineun-bangbeob-3cga"><b>블루스크린 덤프 파일을 WinDbg로 열어 원인 드라이버를 좁히는 방법</b></a><br><sub>블루스크린 화면에 뜬 정지 코드만으로는 원인이 잡히지 않을 때가 많습니다. 같은 코드가 그래픽 드라이버 때문에도, 메모리 불량 때문에도 나오기 때문입니다. 이럴 때 Windows가 남겨 둔 덤프 파일을 열면 멈춘 순간 어떤 드라이버가 실행 중이었는지를 볼 수…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 44m ago</sub><br><a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"><b>Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 51m ago</sub><br><a href="https://www.cockroachlabs.com/blog/source-code-protection/"><b>New versions of CockroachDB are going to be closed source</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 3h ago</sub><br><a href="https://laravel-news.com/laravel-news-community?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel News Community: Share Laravel Packages and Tips</b></a><br><sub>Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 6h ago</sub><br><a href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"><b>Adding custom CodeQL queries to Code Scanning</b></a><br><sub>Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797595800" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797630076" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797595800" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797630076" width="100%" alt="Thanks for stopping by">
 </div>
