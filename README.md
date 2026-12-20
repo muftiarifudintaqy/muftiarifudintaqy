@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797767138" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797785894" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797767138" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797785894" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797767138" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797785894" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/akshinmrv/4548-threads-on-a-31-core-quota-a-week-of-fixing-voxa-an-open-source-video-dubbing-tool-3be3"><b>4,548 threads on a 31-core quota: a week of fixing Voxa, an open-source video dubbing tool</b></a><br><sub>4,548 threads on a 31-core quota: a week of fixing Voxa Engineering report for 14–20 December 2026. All work happened between Thursday the 17th…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/penciltale/the-first-sixty-seconds-decide-if-anyone-comes-back-3eed"><b>The First Sixty Seconds Decide If Anyone Comes Back</b></a><br><sub>Illustration credit: Onboarding Welcome from PencilTale - free hand-drawn pencil illustrations for websites, no attribution needed. Click the…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 32m ago</sub><br><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"><b>Cloudflare blocks users who try to avoid being fingerprinted</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://www.androidauthority.com/google-search-account-comment-3747661/"><b>Google confirms sign-in requirement for extensive search results</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/frontly/css-is-eating-your-javascript-thats-good-news-1bk1"><b>CSS Is Eating Your JavaScript. That's Good News.</b></a><br><sub>For years, the reflex was automatic. Need a modal? Install a library. Need a tooltip? Install another one. Need a scroll animation, a dropdown, a…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/aberteos_a66f9882e3ae358e/self-hosted-crypto-trading-bot-in-one-docker-image-formula-rules-1-minute-backtests-local-api-cjj"><b>Self-Hosted Crypto Trading Bot in One Docker Image: Formula Rules, 1-Minute Backtests &amp; Local API Keys</b></a><br><sub>Most automated crypto trading tools are cloud-hosted SaaS platforms, which means uploading your exchange API keys to someone else's server. I…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"><b>The free-energy principle: a unified brain theory? (2010) [pdf]</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://news.ycombinator.com/item?id=50977627"><b>Ask HN: What are your predictions for 2027?</b></a></td></tr>
 <tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 2d ago</sub><br><a href="https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/"><b>Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js</b></a><br><sub>Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 2d ago</sub><br><a href="https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/"><b>Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core</b></a><br><sub>In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797767138" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797785894" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797767138" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797785894" width="100%" alt="Thanks for stopping by">
 </div>
