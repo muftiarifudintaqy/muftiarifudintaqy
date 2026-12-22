@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797898209" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797946745" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797898209" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797946745" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797898209" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797946745" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/mech_app_ai/silent-green-how-n8n-workflows-lie-to-you-and-what-heartbeat-monitoring-actually-fixes-1lc7"><b>Silent Green: How n8n Workflows Lie to You and What Heartbeat Monitoring Actually Fixes</b></a><br><sub>--- title : &quot;Silent Green: How n8n Workflows Lie to You and What Heartbeat Monitoring Actually Fixes&quot; description : &quot;Why a green execution status…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/mech_app_ai/chicane-how-web-decoys-trap-ai-powered-attackers-before-they-reach-real-agent-infrastructure-2lia"><b>Chicane: How Web Decoys Trap AI-Powered Attackers Before They Reach Real Agent Infrastructure</b></a><br><sub>--- title : &quot;Chicane: How Web Decoys Trap AI-Powered Attackers Before They Reach Real Agent Infrastructure&quot; description : &quot;Chicane is an…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 36m ago</sub><br><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"><b>Opus 5.6 can't write a tokenizer</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 43m ago</sub><br><a href="https://gamemaker.io/en/blog/gamemaker-team-update"><b>An Update from the GameMaker Team</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 7h ago</sub><br><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a><br><sub>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 8h ago</sub><br><a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"><b>These are the Copilot skills GitHub employees use every day</b></a><br><sub>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/roktim_ashraful/union-or-union-all-first-decide-what-a-row-means-57h9"><b>UNION or UNION ALL? First Decide What a Row Means</b></a><br><sub>When combining two lists, decide whether you need distinct values or every recorded event. Two records with the same address might be two real…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/fromyasaka/using-proxies-with-nodriver-authenticated-proxies-rotation-and-leak-checks-5210"><b>Using Proxies with nodriver: Authenticated Proxies, Rotation and Leak Checks</b></a><br><sub>Proxies are one of the first things people reach for when a scraper starts getting blocked, and one of the first places nodriver users get stuck.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://www.vals.ai/research/hand-built-language-model"><b>A Language Model Built by Hand</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://developer.bosch-homecomfortgroup.com/"><b>Bosch launches official heat pump APIs for local and remote access</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 11h ago</sub><br><a href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"><b>How to Build a Typosquatting Checker for Your Domain in Python</b></a><br><sub>In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 20h ago</sub><br><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a><br><sub>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797898209" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797946745" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797898209" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797946745" width="100%" alt="Thanks for stopping by">
 </div>
