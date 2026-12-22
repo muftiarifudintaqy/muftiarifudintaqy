@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1797946745" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1797979772" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1797946745" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1797979772" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1797946745" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1797979772" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/roktim_ashraful/union-or-union-all-first-decide-what-a-row-means-57h9"><b>UNION or UNION ALL? First Decide What a Row Means</b></a><br><sub>When combining two lists, decide whether you need distinct values or every recorded event. Two records with the same address might be two real…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/fromyasaka/using-proxies-with-nodriver-authenticated-proxies-rotation-and-leak-checks-5210"><b>Using Proxies with nodriver: Authenticated Proxies, Rotation and Leak Checks</b></a><br><sub>Proxies are one of the first things people reach for when a scraper starts getting blocked, and one of the first places nodriver users get stuck.…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://www.vals.ai/research/hand-built-language-model"><b>A Language Model Built by Hand</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://developer.bosch-homecomfortgroup.com/"><b>Bosch launches official heat pump APIs for local and remote access</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 11h ago</sub><br><a href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"><b>How to Build a Typosquatting Checker for Your Domain in Python</b></a><br><sub>In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 20h ago</sub><br><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"><b>Highlights from Git 2.98</b></a><br><sub>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/ilya_mozerov_867dbdd91feb/the-null-is-a-sample-too-a-near-bar-verdict-moved-with-one-seed-53fb"><b>The null is a sample too: a near-bar verdict moved with one seed</b></a><br><sub>finest-tunes is a recipe for making a small language model that writes like you, from your own chat history: export, prepare, LoRA-train,…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/andersonfdom/confianca-em-5-segundos-o-checklist-tecnico-por-tras-de-um-perfil-que-converte-94f"><b>Confiança em 5 segundos: o checklist técnico por trás de um perfil que converte</b></a><br><sub>Em 5 segundos, o cliente decide se confia. Não é uma frase de efeito: é o tempo que alguém leva para abrir o perfil de uma empresa desconhecida,…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 38m ago</sub><br><a href="https://github.com/anthropics/crypto-notes/tree/main"><b>Anthropic Crypto-Notes</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 47m ago</sub><br><a href="https://mistral.ai/pricing/"><b>Mistral launching new Max-Tier: $1.8k in Vibe usage</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 5h ago</sub><br><a href="https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go v0.5: Localization and Database Retries</b></a><br><sub>Laravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 5h ago</sub><br><a href="https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings</b></a><br><sub>The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797946745" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1797979772" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1797946745" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1797979772" width="100%" alt="Thanks for stopping by">
 </div>
