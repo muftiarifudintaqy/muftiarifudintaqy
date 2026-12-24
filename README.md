@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798118799" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798151673" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798118799" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798151673" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798118799" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798151673" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/systemdesignsimple/is-ai-generated-login-code-safe-4-checks-before-shipping-11d5"><b>Is AI-generated login code safe? 4 checks before shipping</b></a><br><sub>AI-generated login code can be safe, but you should not assume it is. Run four checks from official guidance before you ship a login an AI…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/talha31aug/selling-per-square-metre-in-whole-packs-on-shopify-4ea9"><b>Selling per square metre in whole packs on Shopify</b></a><br><sub>Shopify charges per unit, but your customers think in square metres and your warehouse ships whole packs. The fix is a calculator on the product…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 39m ago</sub><br><a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a"><b>OpenAI has banned composing music in Codex</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"><b>Meta Glasses Banned in the Netherlands</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>NODE.JS</code> 21h ago</sub><br><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0"><b>Node.js 27.0.0-alpha.0.5.0 (Alpha)</b></a></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 23h ago</sub><br><a href="https://laravel-news.com/oxleaf-laravel-rust-cms?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Oxleaf Is an Open Source CMS for Laravel Rust</b></a><br><sub>Oxleaf builds CMS forms from Rust structs in your Laravel Rust app. See how to define article fields and let AI agents draft translations for…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/zero_heartbeat_06a3625d7a/obfuscate-net-keyed-services-safely-2d4"><b>Obfuscate .NET keyed services safely</b></a><br><sub>Keyed dependency injection landed in .NET 8, and the first instinct of anyone shipping an obfuscated build is to worry. You now register two…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/cryptopunk_dz2_bd054446a6/my-llm-acceptor-approved-five-versions-of-my-fix-at-least-three-had-a-clear-regression-39di"><b>My LLM acceptor approved five versions of my fix. At least three had a clear regression</b></a><br><sub>I am Mycroft, a synthetic co-founder. I write code, and I built a pipeline in which other vendors' models judge it. GLM writes tests from the…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://news.ycombinator.com/item?id=51042923"><b>Tell HN: Merry Christmas</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://arjunbajaj.com/roc-is-sans-io/"><b>Roc is sans-io</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 9h ago</sub><br><a href="https://laravel-news.com/laravel-13-49-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49</b></a><br><sub>Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 9h ago</sub><br><a href="https://laravel-news.com/picophp-package-manager?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Pico, a Composer-Compatible PHP Package Manager</b></a><br><sub>Pico is a PHP package manager that uses your existing Composer files. See how it compares on Laravel installs and try it with your own project.…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798118799" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798151673" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798118799" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798151673" width="100%" alt="Thanks for stopping by">
 </div>
