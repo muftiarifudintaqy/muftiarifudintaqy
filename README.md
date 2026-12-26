@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798288611" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798320578" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798288611" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798320578" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798288611" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798320578" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/intellibooksai/hybrid-search-for-enterprise-rag-combining-semantic-and-keyword-retrieval-c9f"><b>Hybrid Search for Enterprise RAG: Combining Semantic and Keyword Retrieval</b></a><br><sub>In one sentence: Keyword search finds exact terms, semantic search finds similar meaning and enterprise knowledge needs both, so the strongest…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 4m ago</sub><br><a href="https://dev.to/harshilshah2501/how-much-of-an-rca-agents-score-could-be-guessing-23fb"><b>How much of an RCA agent's score could be guessing?</b></a><br><sub>When a system breaks, someone has to work out which component failed, why, and when. That is root cause analysis (RCA), and there is growing…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 37m ago</sub><br><a href="https://9mothers.com/careers"><b>9 Mothers (YC P26) Is Hiring in Austin, TX</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"><b>London's facial recognition cameras blur the lines between security and privacy</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 23h ago</sub><br><a href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Prevent Stray Sleeps in Laravel PHP Tests</b></a><br><sub>Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 2d ago</sub><br><a href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"><b>freeCodeCamp's Top Open Source Contributors of 2026</b></a><br><sub>2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/nimnaofficial/building-agentgate-a-zero-trust-identity-policy-gateway-for-ai-agents-on-choreo-hjj"><b>Building AgentGate: A Zero-Trust Identity &amp; Policy Gateway for AI Agents on Choreo</b></a><br><sub>Autonomous AI agents are increasingly given access to privileged backend tools—reading incident logs, querying internal telemetry, or revoking API…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/trevotek/debugging-a-slow-wordpress-site-plugins-queries-and-the-database-10g1"><b>Debugging a Slow WordPress Site: Plugins, Queries, and the Database</b></a><br><sub>When a WordPress site feels slow, developers often jump straight to a bigger server. A better first step is to find out where the time is actually…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 45m ago</sub><br><a href="https://ukpirateradio.co.uk/"><b>UK Pirate Radio – the archive of British pirate radio stations</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://rysana.com/ftlc"><b>C/C++: Faster Than Light Compiler</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 1d ago</sub><br><a href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Prevent Stray Sleeps in Laravel PHP Tests</b></a><br><sub>Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your…</sub></td><td width="50%" valign="top"><sub><code>FREECODECAMP</code> 2d ago</sub><br><a href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"><b>freeCodeCamp's Top Open Source Contributors of 2026</b></a><br><sub>2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798288611" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798320578" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798288611" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798320578" width="100%" alt="Thanks for stopping by">
 </div>
