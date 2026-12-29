@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798472890" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798507998" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798472890" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798507998" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798472890" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798507998" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 5m ago</sub><br><a href="https://dev.to/wealthville/make-a-solana-yield-bot-auditable-before-making-it-fast-2obe"><b>Make a Solana Yield Bot Auditable Before Making It Fast</b></a><br><sub>Make a Solana Yield Bot Auditable Before Making It Fast A yield bot can quote a pool’s APR to four decimal places and still make a poor call. The…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/hiba_e/a-simple-image-lightbox-using-the-dialog-element-3cbg"><b>A Simple Image Lightbox Using the dialog Element</b></a><br><sub>Gallery lightboxes used to need a library to handle focus, the Escape key and the dark background. The element does most of that already when…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 35m ago</sub><br><a href="https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/"><b>Why you can't get into big marathons anymore</b></a></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 2h ago</sub><br><a href="https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Cache Event and Command Discovery in Laravel PHP Tests</b></a><br><sub>The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://www.openssh.org/releasenotes.html"><b>OpenSSH 10.7 Released</b></a></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 3d ago</sub><br><a href="https://laravel-news.com/laravel-prevent-stray-sleeping?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Prevent Stray Sleeps in Laravel PHP Tests</b></a><br><sub>Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/perrylink/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3na"><b>Routing agent prompts to Ollama with pre-token cloud fallback</b></a><br><sub>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/lopster568/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better-i-had-none-2ohm"><b>A maintainer asked what evidence I had that my change was better. I had none</b></a><br><sub>In August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 27m ago</sub><br><a href="https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"><b>Springer Nature websites offline for days after cyberattack</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://inference.coop/"><b>Inference Cooperative</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 10h ago</sub><br><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"><b>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</b></a><br><sub>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 12h ago</sub><br><a href="https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Cache Event and Command Discovery in Laravel PHP Tests</b></a><br><sub>The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798472890" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798507998" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798472890" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798507998" width="100%" alt="Thanks for stopping by">
 </div>
