@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798507998" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798555277" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798507998" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798555277" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798507998" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798555277" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/perrylink/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-3na"><b>Routing agent prompts to Ollama with pre-token cloud fallback</b></a><br><sub>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 3m ago</sub><br><a href="https://dev.to/lopster568/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better-i-had-none-2ohm"><b>A maintainer asked what evidence I had that my change was better. I had none</b></a><br><sub>In August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 27m ago</sub><br><a href="https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"><b>Springer Nature websites offline for days after cyberattack</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://inference.coop/"><b>Inference Cooperative</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 10h ago</sub><br><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"><b>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</b></a><br><sub>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 12h ago</sub><br><a href="https://laravel-news.com/laravel-cache-events-commands-tests?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Cache Event and Command Discovery in Laravel PHP Tests</b></a><br><sub>The WithCachedEvents and WithCachedCommands traits stop Laravel PHP tests from scanning listener and command directories for every test in the…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/sherotree/convert-a-jpg-photo-to-webp-before-you-add-it-to-a-page-that-serves-webp-1aga"><b>Convert a JPG photo to WebP before you add it to a page that serves WebP</b></a><br><sub>A photo is exported from the design file as a JPG and dropped into a page that already serves its other photos as WebP. The JPG is larger than it…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 2m ago</sub><br><a href="https://dev.to/shubhampalriwala/langgraph-evaluation-final-answers-trajectories-nodes-and-production-evals-4ao8"><b>LangGraph evaluation: final answers, trajectories, nodes and production evals</b></a><br><sub>To evaluate a LangGraph agent, test it at three levels: the final answer, the path it took, and the individual nodes that make decisions. Run the…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 25m ago</sub><br><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"><b>Google says attacker copied Gemini 4 Hydrogen and Carbon code</b></a></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 41m ago</sub><br><a href="https://laravel-news.com/laravel-go-passkeys?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Passkeys for Laravel Go: Add Passwordless WebAuthn Login</b></a><br><sub>Passkeys for Laravel Go adds passwordless WebAuthn login to Laravel Go apps, using the same JavaScript client and database table as Laravels PHP…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 41m ago</sub><br><a href="https://laravel-news.com/tungsten-laravel-go-admin-panel?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Tungsten: An Admin Panel for Laravel for Go</b></a><br><sub>Tungsten builds a Laravel for Go admin panel from Go model resources. Define searchable tables and validated forms, then ship the React UI in your…</sub></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://github.com/constantterm/gln/tree/main"><b>Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.</b></a></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798507998" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798555277" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798507998" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798555277" width="100%" alt="Thanks for stopping by">
 </div>
