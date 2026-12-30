@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798638510" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798674574" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798638510" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798674574" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798638510" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798674574" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/weichen31490/designing-flexible-installment-payment-workflows-305n"><b>Designing Flexible Installment Payment Workflows</b></a><br><sub>Building a BNPL Platform: From Architecture to Production — Part 05 Creating an installment schedule is relatively straightforward. Managing that…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/avadhesh_singh/avadhesh-singh-why-im-building-jiet-code-for-students-learning-dsa-and-java-189n"><b>Avadhesh Singh: why I’m building Jiet Code for students learning DSA and Java</b></a><br><sub>I’m Avadhesh Singh, a B.Tech Computer Science student at JIET Jodhpur and founder of Oracticle. Most of what I build starts with a problem I can…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 51m ago</sub><br><a href="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/"><b>The end of coding, and the beginning of doing</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 55m ago</sub><br><a href="https://www.youtube.com/watch?v=JqJ159pngY8"><b>1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 22h ago</sub><br><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"><b>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</b></a><br><sub>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents,…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 23h ago</sub><br><a href="https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Livewire 4.4.14 Fixes Critical Remote Code Execution Bug</b></a><br><sub>Livewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 9m ago</sub><br><a href="https://dev.to/suresh_kumar_de3920bedd1c/lecture-18-preference-alignment-beyond-sft-dpo-kto-and-ppo-40aa"><b>Lecture 18: Preference Alignment Beyond SFT — DPO, KTO and PPO</b></a><br><sub>After pre-training and supervised fine-tuning (SFT), a model can follow instructions, but it still gives answers that vary in quality, tone and…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 10m ago</sub><br><a href="https://dev.to/hackrs_3352/the-model-editor-maps-two-grant-lists-what-else-is-in-the-record-odm"><b>The Model Editor Maps Two Grant Lists. What Else Is in the Record?</b></a><br><sub>Open Resources → Models to answer a simple question — who can pick this model? — and the editor answers immediately: a member list, a group list,…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 49m ago</sub><br><a href="https://xeiaso.net/blog/2026/anubis-steam-deck/"><b>How to Install Anubis on SteamOS</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 59m ago</sub><br><a href="https://zeitforge.app/r/dmestas/quarry"><b>A Forge for Fossil Repositories</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 8h ago</sub><br><a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"><b>Coding agents, automation, and Git under the hood: Top blog posts of 2026</b></a><br><sub>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 10h ago</sub><br><a href="https://laravel-news.com/laravel-13-50-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>OPcache Preloading and bootConsole() in Laravel PHP 13.50</b></a><br><sub>Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798638510" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798674574" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798638510" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798674574" width="100%" alt="Thanks for stopping by">
 </div>
