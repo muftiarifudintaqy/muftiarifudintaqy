@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798585967" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798608305" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798585967" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798608305" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798585967" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798608305" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/krazyarcher/generate-llmstxt-and-localbusiness-json-ld-for-client-sites-automatically-geo-aeo-2eo"><b>Generate llms.txt and LocalBusiness JSON-LD for Client Sites Automatically (GEO / AEO)</b></a><br><sub>Disclosure: I built the Apify Actors ( krazyarcher/reckongeo-generator , krazyarcher/reckonseo-auditor , krazyarcher/reckon-all-in-one-suite ) and…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 8m ago</sub><br><a href="https://dev.to/danvj/how-i-filtered-593-raw-sec-edgar-form-d-filings-down-to-100-operating-startups-live-dnsmx-1o94"><b>How I Filtered 593 Raw SEC EDGAR Form D Filings Down to 100 Operating Startups (+ Live DNS/MX Checks) in Python</b></a><br><sub>Every day, US companies that raise private capital file Form D with the SEC. Unlike Crunchbase or press releases, Form D hits efts.sec.gov and…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"><b>Why is everyone making the same game?</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 2h ago</sub><br><a href="https://boppreh.com/strings"><b>String operations are evil, pick a better data structure instead</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 7h ago</sub><br><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"><b>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</b></a><br><sub>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents,…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 8h ago</sub><br><a href="https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Livewire 4.4.14 Fixes Critical Remote Code Execution Bug</b></a><br><sub>Livewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update.…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/edengilbertus/did-that-email-send-sometimes-the-honest-answer-is-i-dont-know-2a3"><b>Did that email send? Sometimes the honest answer is &quot;I don't know&quot;</b></a><br><sub>Staff in a system I look after reply to people by email from a dashboard. They press send, the reply goes into a queue, and a scheduled job…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 7m ago</sub><br><a href="https://dev.to/modelito/minicpm-o-55-weights-are-open-it-talks-while-it-calls-tools-but-not-on-a-32-gb-mac-30ca"><b>MiniCPM-o 5.5 weights are open: it talks while it calls tools, but not on a 32 GB Mac</b></a><br><sub>OpenBMB opened the weights of MiniCPM-o 5.5 on December 29, 2026, under Apache 2.0. It is a voice and video model that keeps listening and…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/"><b>I Can't Afford to Quit Facebook</b></a></td><td width="50%" valign="top"><sub><code>HN</code> 1h ago</sub><br><a href="https://www.assemblee-nationale.fr/"><b>France's National Assembly website defaced</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 13h ago</sub><br><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"><b>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</b></a><br><sub>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents,…</sub></td><td width="50%" valign="top"><sub><code>LARAVEL</code> 14h ago</sub><br><a href="https://laravel-news.com/livewire-rce-vulnerability?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>Livewire 4.4.14 Fixes Critical Remote Code Execution Bug</b></a><br><sub>Livewire 4.4.14 patches a critical remote code execution vulnerability in paginated components. See which versions are affected and how to update.…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798585967" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798608305" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798585967" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798608305" width="100%" alt="Thanks for stopping by">
 </div>
