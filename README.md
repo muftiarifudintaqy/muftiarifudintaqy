@@ -18,24 +18,24 @@
 
 <img src="assets/stack.svg?v=4" width="100%" alt="Tech stack">
 
-<img src="assets/stats.svg?v=1798694834" width="100%" alt="GitHub contribution stats">
+<img src="assets/stats.svg?v=1798725611" width="100%" alt="GitHub contribution stats">
 
-<img src="assets/skyline.svg?v=1798694834" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
+<img src="assets/skyline.svg?v=1798725611" width="100%" alt="Contributions over the last 12 months as an isometric skyline">
 
-<img src="assets/news.svg?v=1798694834" width="100%" alt="Dev news">
+<img src="assets/news.svg?v=1798725611" width="100%" alt="Dev news">
 
 </div>
 
 <!--NEWS:START-->
 <table>
-<tr><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/mamalubitlal/44-of-my-704-titles-were-too-long-and-the-worst-page-was-the-price-page-bik"><b>44 of my 704 titles were too long, and the worst page was the price page</b></a><br><sub>I read every on my site and counted the characters. 704 pages, 44 titles over 60. The worst two were the pages that ask for money. Nobody notices…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 6m ago</sub><br><a href="https://dev.to/its2pawan/least-privilege-discord-bots-ask-for-fewer-permissions-break-fewer-servers-14lb"><b>Least-Privilege Discord Bots: Ask for Fewer Permissions, Break Fewer Servers</b></a><br><sub>By Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi, India. I build Discord bots, Minecraft plugins, and small web tools. GitHub:…</sub></td></tr>
-<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 13h ago</sub><br><a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"><b>Coding agents, automation, and Git under the hood: Top blog posts of 2026</b></a><br><sub>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and…</sub></td><td width="50%" valign="top"><sub><code>NODE.JS</code> 15h ago</sub><br><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0"><b>Node.js 27.0.0-alpha.0.6.0 (Alpha)</b></a></td></tr>
-<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 15h ago</sub><br><a href="https://laravel-news.com/laravel-13-50-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>OPcache Preloading and bootConsole() in Laravel PHP 13.50</b></a><br><sub>Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 2d ago</sub><br><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"><b>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</b></a><br><sub>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents,…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/echakiri/how-to-capture-post-resume-diagnostics-with-a-systemd-sleep-hook-21a"><b>How to Capture Post-Resume Diagnostics With a systemd Sleep Hook</b></a><br><sub>TL;DR A systemd sleep hook is an executable placed in /usr/lib/systemd/system-sleep/ that systemd-suspend.service runs twice per sleep cycle, once…</sub></td><td width="50%" valign="top"><sub><code>DEV</code> 1m ago</sub><br><a href="https://dev.to/kiril_urbonas_a66499a89ad/fix-permission-denied-connecting-to-the-docker-daemon-3ha6"><b>Fix &quot;Permission Denied&quot; Connecting to the Docker Daemon</b></a><br><sub>Fix &quot;permission denied while trying to connect to the Docker daemon socket&quot; by adding your user to the docker group with sudo usermod -aG docker…</sub></td></tr>
+<tr><td width="50%" valign="top"><sub><code>GITHUB</code> 22h ago</sub><br><a href="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"><b>Coding agents, automation, and Git under the hood: Top blog posts of 2026</b></a><br><sub>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and…</sub></td><td width="50%" valign="top"><sub><code>NODE.JS</code> 1d ago</sub><br><a href="https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0"><b>Node.js 27.0.0-alpha.0.6.0 (Alpha)</b></a></td></tr>
+<tr><td width="50%" valign="top"><sub><code>LARAVEL</code> 1d ago</sub><br><a href="https://laravel-news.com/laravel-13-50-0?utm_medium=feed&amp;utm_source=feedpress.me&amp;utm_campaign=Feed%3A+laravelnews"><b>OPcache Preloading and bootConsole() in Laravel PHP 13.50</b></a><br><sub>Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test…</sub></td><td width="50%" valign="top"><sub><code>GITHUB</code> 2d ago</sub><br><a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"><b>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</b></a><br><sub>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents,…</sub></td></tr>
 </table>
 <!--NEWS:END-->
 
 <div align="center">
-<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798694834" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
+<a href="https://muftzyxslwly.my.id/snake.html"><img src="assets/pulse.svg?v=1798725611" width="100%" alt="Commit Snake: a snake that eats every day I committed code. Click to play it yourself."></a>
 
-<img src="assets/footer.svg?v=1798694834" width="100%" alt="Thanks for stopping by">
+<img src="assets/footer.svg?v=1798725611" width="100%" alt="Thanks for stopping by">
 </div>
